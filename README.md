@@ -1,3 +1,5 @@
+
+
 # 选课余量监控
 
 这是一个本地运行的选课余量提醒脚本。它会打开浏览器，由你手动登录教务系统，然后定时检查页面上的课程余量，并通过飞书自定义机器人提醒你。
@@ -165,6 +167,7 @@ ALERT_ON_UNCERTAIN=false
 
 说明：
 
+- `COURSE_PAGE_URL`：教务系统选课页面的 URL，脚本启动后会打开此页面。
 - `REFRESH_INTERVAL_MINUTES`：检查间隔，默认 1 分钟。
 - `REFRESH_MODE`：刷新方式，默认 `soft`。
 - `SAVE_SCREENSHOTS`：是否保存截图，默认 `false`。
